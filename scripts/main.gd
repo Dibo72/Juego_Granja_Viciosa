@@ -37,18 +37,22 @@ func _process(delta: float) -> void:
 
 
 func _on_cueva_1_body_entered(body: Node2D) -> void:
-	get_tree().change_scene_to_file("res://scenes/levels/Ruleta.tscn")
+	if Global.cueva1:
+		get_tree().change_scene_to_file("res://scenes/levels/Ruleta.tscn")
 
 
 func _on_cueva_2_body_entered(body: Node2D) -> void:
-		pass
+	pass
+	#if Global.cueva2:
 		#get_tree().change_scene_to_file("res://scenes/levels/Mina.tscn")
 
 
 func _on_cueva_3_body_entered(body: Node2D) -> void:
 	pass
+	#if Global.cueva3:
 		#get_tree().change_scene_to_file("res://scenes/levels/Mina.tscn")
 
 
 func _on_tienda_body_entered(body: Node2D) -> void:
-	get_tree().change_scene_to_file("res://scenes/levels/Tienda.tscn")
+	if Global.cueva1:
+		get_tree().change_scene_to_file("res://scenes/levels/Tienda.tscn")

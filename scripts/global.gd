@@ -5,7 +5,7 @@ var dialogo_inicio_visto := false
 var dialogo_10_visto := false
 var recolectando := false
 
-var monedas = 10
+var monedas = 0
 var juegos1: int
 
 var porcMedia =32.0
